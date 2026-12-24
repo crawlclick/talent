@@ -8,7 +8,7 @@ work_mode: remote
 location: India
 timezone: UTC+5:30
 areas: Android, Kotlin, SDKs, API validation
-links: https://github.com/ahmaddabeer
+links: https://github.com/ahmaddabeer, https://www.linkedin.com/in/ahmaddabeer/, https://drive.google.com/drive/folders/13J5ubdVNFy_x_yoCU35XYLiaSUiv9j8o
 ---
 
 ## What I can do for you
@@ -22,4 +22,4 @@ I help Android library teams keep their public APIs stable, using ABI validation
 
 ## How to reach me
 
-[GitHub](https://github.com/ahmaddabeer) · [LinkedIn](https://www.linkedin.com/in/ahmaddabeer/) · [Resume](https://drive.google.com/drive/folders/13J5ubdVNFy_x_yoCU35XYLiaSUiv9j8o)
+Through the links above.
