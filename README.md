@@ -11,7 +11,9 @@ Everyone listed here has had at least one pull request merged in a public [crawl
 ## Directory
 
 <!-- directory:start -->
-_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+| | Who | What they do | Availability | Areas | Merged PRs |
+|---|---|---|---|---|---|
+| <img src="https://github.com/ahmaddabeer.png?size=96" width="40" height="40" alt="ahmaddabeer"> | [Dabeer Ahmad](people/ahmaddabeer.md) · [@ahmaddabeer](https://github.com/ahmaddabeer)<br>India, UTC+5:30 | Android developer working with Kotlin libraries | Open to offers<br>contract, consulting · remote | Android, Kotlin, Jetpack Compose, Native Android Development, MVVM, Hilt, SDKs, API validation | [2](https://github.com/search?q=org%3Acrawlclick+is%3Apublic+is%3Apr+is%3Amerged+author%3Aahmaddabeer&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
