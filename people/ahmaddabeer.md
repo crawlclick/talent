@@ -19,6 +19,7 @@ I help Android library teams keep their public APIs stable, using ABI validation
 
 - [Added ABI validation and API dump check for crawlclick and crawlclick-compose](https://github.com/crawlclick/crawlclick-android/pull/6)
 
+
 ## How to reach me
 
-Through the links above.
+[GitHub](https://github.com/ahmaddabeer) · [LinkedIn](https://www.linkedin.com/in/ahmaddabeer/) · [Resume](https://drive.google.com/drive/folders/13J5ubdVNFy_x_yoCU35XYLiaSUiv9j8o)
