@@ -7,7 +7,7 @@ open_to: contract, consulting
 work_mode: remote
 location: India
 timezone: UTC+5:30
-areas: Android, Kotlin, SDKs, API validation
+areas: Android, Kotlin, Jetpack Compose, Native Android Development, MVVM, Hilt, SDKs, API validation
 links: https://github.com/ahmaddabeer
 ---
 
