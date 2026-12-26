@@ -3,11 +3,11 @@ github: dhayveed
 name: David Joel
 headline: Software Developer | Product Designer | Web & Mobile Engineering
 availability: open-to-offers
-open_to: full-time, contract, freelance, consulting
+open_to: full-time, contract, consulting
 work_mode: remote
 location: Nigeria
 timezone: UTC+1
-areas: Figma, ProtoPie, PHP, Laravel, JavaScript, TypeScript, React, Node.js, Flutter, WordPress
+areas: Figma, PHP, Laravel, TypeScript, React, Node.js, Flutter, WordPress
 links: https://github.com/dhayveed
 ---
 
