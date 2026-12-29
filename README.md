@@ -14,6 +14,7 @@ Everyone listed here has had at least one pull request merged in a public [crawl
 | | Who | What they do | Availability | Areas | Merged PRs |
 |---|---|---|---|---|---|
 | <img src="https://github.com/ahmaddabeer.png?size=96" width="40" height="40" alt="ahmaddabeer"> | [Dabeer Ahmad](people/ahmaddabeer.md) · [@ahmaddabeer](https://github.com/ahmaddabeer)<br>India, UTC+5:30 | Android developer working with Kotlin libraries | Open to offers<br>contract, consulting · remote | Android, Kotlin, Jetpack Compose, Native Android Development, MVVM, Hilt, SDKs, API validation | [2](https://github.com/search?q=org%3Acrawlclick+is%3Apublic+is%3Apr+is%3Amerged+author%3Aahmaddabeer&type=pullrequests) |
+| <img src="https://github.com/forsakenhug.png?size=96" width="40" height="40" alt="forsakenhug"> | [Gustavo Santos](people/forsakenhug.md) · [@forsakenhug](https://github.com/forsakenhug)<br>Brazil, UTC-3 | Web Developer | Open to offers<br>collaboration · remote | Web apps, backend APIs, Node.js, Windows CI | [2](https://github.com/search?q=org%3Acrawlclick+is%3Apublic+is%3Apr+is%3Amerged+author%3Aforsakenhug&type=pullrequests) |
 <!-- directory:end -->
 
 ## How it works
